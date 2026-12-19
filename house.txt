@@ -1,0 +1,10 @@
+# Who sits here. Dresses are sheet names in the general store.
+auth: DESK
+title: DeskWorld
+surface_folder: DeskWorld
+surface_name: DeskWorld
+surface_id: desk_DeskWorld[0]
+surface_config_id: surf-desk_DeskWorld[0]
+port: 43167
+felt: green
+mira: phosphor

@@ -1,0 +1,15 @@
+---
+store:
+  file: leaf[0]-thepaper.chip
+chip:
+  uid: leaf[0]
+  name: the paper
+  auth: desk
+pin:
+  tps_created: 1797701218
+  tps_updated: 1797701218
+  tags: []
+---
+A blank page for whatever comes next.
+
+Press Ctrl+` to open Mira and type.

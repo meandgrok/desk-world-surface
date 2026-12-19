@@ -1,0 +1,8 @@
+{
+  "title": "DeskWorld",
+  "id": "desk-world",
+  "profile": "desk",
+  "port": 43167,
+  "run_script": "run-in-deck-host.py",
+  "description": "DeskWorld surface: one cozy desk for papers, bins, books, and shelves, with a built-in colorway switcher (desk_sys server on :43167)."
+}

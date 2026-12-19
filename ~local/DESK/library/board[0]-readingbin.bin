@@ -1,0 +1,17 @@
+---
+store:
+  file: board[0]-readingbin.bin
+  type: bin
+  bit_count: 0
+bin:
+  uid: board[0]
+  type: board
+  name: reading bin
+  auth: desk
+  class: box
+  chips: []
+pin:
+  tps_created: 1797701210
+  tps_updated: 1797701210
+  tags: []
+---

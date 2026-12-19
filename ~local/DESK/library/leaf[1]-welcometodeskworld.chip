@@ -1,0 +1,20 @@
+---
+store:
+  file: leaf[1]-welcometodeskworld.chip
+chip:
+  uid: leaf[1]
+  name: welcome to deskworld
+  auth: desk
+pin:
+  tps_created: 1797701218
+  tps_updated: 1797701218
+  tags: []
+---
+Welcome to DeskWorld!
+
+This is one cozy desk for papers, bins, books, and shelves.
+
+- Drag papers around the felt.
+- Drop a paper on a bin, book, or shelf to file it.
+- Pick a colorway from the menu in the top bar.
+- Open Mira with Ctrl+` and try: dress up list

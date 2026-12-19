@@ -1,0 +1,11 @@
+# DeskWorld fax docks
+# One host per line. Lines starting with # and blank lines are skipped.
+# Format:  id | label | folder path
+#          id | folder path          (label defaults to id)
+#
+# Relative folders are resolved from this DeskWorld folder.
+# A desk can add its own list at ~local/<user>/fax-hosts.txt.
+# The same id in a later file wins. Click the fax face to cycle docks.
+# Re-faxing overwrites the same slug.md in that folder.
+
+fax-dock | Fax Dock | ~local/fax-dock

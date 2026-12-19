@@ -1,0 +1,14 @@
+---
+store:
+  file: leaf[3]-weekendplans.chip
+chip:
+  uid: leaf[3]
+  name: weekend plans
+  auth: desk
+pin:
+  tps_created: 1797701218
+  tps_updated: 1797701218
+  tags: []
+---
+Saturday: tidy the shelf, write a letter.
+Sunday: long walk, then read.

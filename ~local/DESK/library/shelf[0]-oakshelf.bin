@@ -1,0 +1,17 @@
+---
+store:
+  file: shelf[0]-oakshelf.bin
+  type: bin
+  bit_count: 0
+bin:
+  uid: shelf[0]
+  type: shelf
+  name: oak shelf
+  auth: desk
+  class: shelf
+  chips: []
+pin:
+  tps_created: 1797701210
+  tps_updated: 1797701210
+  tags: []
+---

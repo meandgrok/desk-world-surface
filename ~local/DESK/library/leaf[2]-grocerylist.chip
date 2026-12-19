@@ -1,0 +1,17 @@
+---
+store:
+  file: leaf[2]-grocerylist.chip
+chip:
+  uid: leaf[2]
+  name: grocery list
+  auth: desk
+pin:
+  tps_created: 1797701218
+  tps_updated: 1797701218
+  tags: []
+---
+- tea
+- honey
+- bread
+- oranges
+- a new notebook

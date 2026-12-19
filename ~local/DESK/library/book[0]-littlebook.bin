@@ -1,0 +1,17 @@
+---
+store:
+  file: book[0]-littlebook.bin
+  type: bin
+  bit_count: 0
+bin:
+  uid: book[0]
+  type: book
+  name: little book
+  auth: desk
+  class: book
+  chips: []
+pin:
+  tps_created: 1797701210
+  tps_updated: 1797701210
+  tags: []
+---

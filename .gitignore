@@ -1,0 +1,17 @@
+**/__pycache__/
+*.py[cod]
+*.log
+desk-server.log
+Thumbs.db
+.DS_Store
+
+# Backup copies
+*.bak
+*.bak-*
+
+# Runtime state
+~local/colorway.json
+~local/fax-dock/
+~local/*/~trash/
+~local/*/import_cursors/
+store/

@@ -1,0 +1,17 @@
+---
+store:
+  file: envelope[0]-trash.bin
+  type: bin
+  bit_count: 0
+bin:
+  uid: envelope[0]
+  type: envelope
+  name: trash
+  auth: DESK
+  class: envelope
+  chips: []
+pin:
+  tps_created: 1797701210
+  tps_updated: 1797701210
+  tags: ["trash-can"]
+---
